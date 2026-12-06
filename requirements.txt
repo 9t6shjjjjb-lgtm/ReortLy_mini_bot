@@ -1,10 +1,8 @@
 import telebot
 from telebot import types
 
-# Замените на ваш токен от @BotFather
 BOT_TOKEN = '8396444950:AAFXhTKqTLAA4YKJeI4_Cq5C2y5SRZkhMAM'
 
-# Замените на ваши реальные ссылки
 GROUP_URL = 'https://t.me/+_EHq6L3JNRM5ZDIy'  
 SUPPORT_URL = 'https://t.me/gl0riks_sin4'
 bot = telebot.TeleBot(BOT_TOKEN)
